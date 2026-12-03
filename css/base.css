@@ -1,3 +1,12 @@
+/* ===== Base Reset ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body, h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+
 :root {
   --bg-primary: #f5f7ff;
   --bg-tinted: #eaeefd;
@@ -20,7 +29,7 @@
   --error: #ff6b6b;
 
   --hero-glow: rgba(120, 130, 210, 0.2);
-  --hero-brush: url("../assets/images/hero-brush-light.webp");
+  --hero-brush: url("../images/hero-brush-light.webp");
   --hero-brush-opacity: 0.85;
   --hero-shadow: rgba(20, 20, 60, 0.3);
 
@@ -41,6 +50,7 @@
   --shadow-sm: 0 2px 8px rgba(20, 20, 60, 0.06);
   --shadow-md: 0 12px 28px rgba(20, 20, 60, 0.12);
   --transition: 0.2s ease;
+  --header-height: 72px;
 }
 
 [data-theme="dark"] {
@@ -60,7 +70,7 @@
   --cta-bg: #e11043;
 
   --hero-glow: rgba(255, 77, 121, 0.14);
-  --hero-brush: url("../assets/images/hero-brush-dark.webp");
+  --hero-brush: url("../images/hero-brush-dark.webp");
   --hero-brush-opacity: 0.75;
   --hero-shadow: rgba(0, 0, 0, 0.6);
 

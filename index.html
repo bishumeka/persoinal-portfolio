@@ -1,235 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Bishaw Mekitachew, a third-year Computer Science student.">
   <title>Bishaw Mekitachew | Computer Science Student</title>
-  <meta name="description" content="Personal portfolio of Bishaw Mekitachew, a third-year Computer Science student focused on software development, databases, and clean engineering." />
-  <link rel="stylesheet" href="css/reset.css" />
-  <link rel="stylesheet" href="css/variables.css" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Primary">
-      <a href="#hero" class="nav__logo">Bishaw<span>.</span></a>
-
-      <ul class="nav__links" id="nav-menu">
-        <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#projects" class="nav__link">Projects</a></li>
-        <li><a href="#skills" class="nav__link">Skills</a></li>
-        <li><a href="#contact" class="nav__link nav__cta">Contact Me</a></li>
-      </ul>
-
-      <div class="nav__controls">
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Dark mode" aria-pressed="false">
-          <svg class="theme-toggle__moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-toggle__sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
-          </svg>
-        </button>
-        <button type="button" class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header>
+    <nav class="container navbar">
+      <a href="#home" class="logo">Bishaw<span>.</span></a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="cta">Contact Me</a>
     </nav>
   </header>
 
   <main>
-    <section id="hero" class="hero">
-      <div class="container hero__grid">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
         <div>
           <p class="eyebrow">Hello, I'm</p>
-          <h1 class="hero__title">
-            <span class="hero__first-name">Bishaw</span>
-            <span class="hero__last-name">Mekitachew</span>
-          </h1>
-          <p class="hero__role">Third-Year Computer Science Student</p>
-          <p class="hero__summary">
-            Curious about how software and databases work under the hood. I enjoy turning computer
-            science fundamentals into structured, reliable projects and learning new technologies
-            along the way.
+          <h1>Bishaw <span>Mekitachew</span></h1>
+          <p class="role">Third-Year Computer Science Student</p>
+          <p class="summary">
+            Curious about how software and databases work under the hood. I enjoy turning
+            computer science fundamentals into structured, reliable projects.
           </p>
-          <div class="hero__actions">
-            <a href="#contact" class="btn btn--primary">Contact Me</a>
-            <a href="#projects" class="btn btn--outline">View Projects</a>
+          <div class="buttons">
+            <a href="#contact" class="btn primary">Contact Me</a>
+            <a href="#projects" class="btn">View Projects</a>
           </div>
         </div>
-
-        <div class="hero__media">
-          <div class="hero__brush"></div>
-          <img src="assets/images/hero-person.png" class="hero__img" 
-           width="712" height="961" 
-           fetchpriority="high" />
+        <div class="hero-image">
+          <img src="images/hero-person.webp" alt="Portrait of Bishaw Mekitachew" width="838" height="1017">
         </div>
       </div>
     </section>
 
-    <section id="about" class="section section--tinted">
-      <div class="container container--narrow">
+    <section id="about" class="tinted">
+      <div class="container">
         <p class="eyebrow">About Me</p>
-        <h2 class="section__title">Learning by building, one system at a time.</h2>
-        <p class="about__text">
-          I'm a third-year Bachelor of Science student in <strong>Computer Science</strong> at
-          Wolaita Sodo University, building a strong foundation in software engineering, relational
-          database design, and data structures &amp; algorithms. Rather than just memorizing theory,
-          I like understanding how systems work—from modeling ER diagrams and writing structured SQL
-          to organizing clean object-oriented code in Java.
+        <h2>Learning by building, one system at a time.</h2>
+        <p class="text">
+          I'm a third-year Computer Science student at Wolaita Sodo University, building a strong
+          foundation in software engineering, relational database design, and data structures
+          &amp; algorithms. I like understanding how systems work, from modeling ER diagrams and
+          writing SQL to organizing clean object-oriented code in Java.
         </p>
-        <p class="about__text">
-          <strong>Career Goals:</strong> My goal is to grow into a versatile software and backend
-          engineer who builds reliable, well-structured applications. I'm actively sharpening my web
-          development fundamentals and looking forward to internships and collaborative projects
-          where I can learn from experienced engineers and deliver real value.
+        <p class="text">
+          <strong>Career goals:</strong> I want to grow into a versatile software and backend
+          engineer who builds reliable, well-structured applications, and I'm looking for
+          internships and collaborative projects where I can learn from experienced engineers.
         </p>
       </div>
     </section>
 
-    <section id="projects" class="section">
+    <section id="projects">
       <div class="container">
         <p class="eyebrow">Selected Work</p>
-        <h2 class="section__title">Projects</h2>
-        <div class="projects__grid">
-        <article class="project-card">
-          <img src="assets/images/project-1.png" alt="Screenshot of Course Scheduling &amp; Timetable Database System" class="project-card__img" loading="lazy" />
-          <div class="project-card__body">
-            <h3 class="project-card__title">Course Scheduling &amp; Timetable Database System</h3>
-            <p class="project-card__desc">Designed the Entity-Relationship (ER) model and implemented a MySQL database to assign, add, update, and remove course schedules using relational SQL fundamentals.</p>
-            <ul class="tag-list" aria-label="Skills used">
-              <li class="tag">MySQL</li>
-              <li class="tag">ER Modeling</li>
-              <li class="tag">SQL</li>
+        <h2>Projects</h2>
+        <div class="cards two">
+          <article class="card">
+            <img src="images/project-1.png" alt="ER diagram of the course scheduling database">
+            <h3>Course Scheduling &amp; Timetable Database</h3>
+            <p>Designed the ER model and implemented a MySQL database to assign, add, update, and remove course schedules.</p>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>ER Modeling</li>
+              <li>SQL</li>
             </ul>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/images/project-2.png" alt="Screenshot of Employee Management System" class="project-card__img" loading="lazy" />
-          <div class="project-card__body">
-            <h3 class="project-card__title">Employee Management System</h3>
-            <p class="project-card__desc">Built a Java application applying core OOP principles—encapsulation and inheritance—across role-specific classes (Employee, Developer, Manager) with a dedicated Login Frame interface.</p>
-            <ul class="tag-list" aria-label="Skills used">
-              <li class="tag">Java</li>
-              <li class="tag">OOP</li>
-              <li class="tag">Desktop GUI</li>
+            <a href="files/course-scheduling-database.pdf" class="more">Read the report</a>
+          </article>
+
+          <article class="card">
+            <img src="images/project-2.png" alt="Title slide of the Employee Management System">
+            <h3>Employee Management System</h3>
+            <p>Built a Java application applying encapsulation and inheritance across Employee, Developer, and Manager classes, with a login screen.</p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>OOP</li>
+              <li>Desktop GUI</li>
             </ul>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/images/project-3.png" alt="Screenshot of Ride-Sharing Database Management System" class="project-card__img" loading="lazy" />
-          <div class="project-card__body">
-            <h3 class="project-card__title">Ride-Sharing Database Management System</h3>
-            <p class="project-card__desc">Designed and implemented an Oracle database system for ride-sharing operations, applying advanced SQL concepts and structured relational schema design.</p>
-            <ul class="tag-list" aria-label="Skills used">
-              <li class="tag">Oracle SQL</li>
-              <li class="tag">Advanced DBMS</li>
-              <li class="tag">Schema Design</li>
+            <a href="files/employee-management-system.pdf" class="more">Read the report</a>
+          </article>
+
+          <article class="card">
+            <img src="images/project-3.png" alt="ER diagram of the ride-sharing database">
+            <h3>Ride-Sharing Database System</h3>
+            <p>Designed and implemented an Oracle database for ride-sharing operations using advanced SQL and a structured relational schema.</p>
+            <ul class="tags">
+              <li>Oracle SQL</li>
+              <li>Advanced DBMS</li>
+              <li>Schema Design</li>
             </ul>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="assets/images/project-4.png" alt="Screenshot of Data Structures &amp; Algorithms Suite" class="project-card__img" loading="lazy" />
-          <div class="project-card__body">
-            <h3 class="project-card__title">Data Structures &amp; Algorithms Suite</h3>
-            <p class="project-card__desc">Implemented core sorting and searching algorithms from scratch to strengthen algorithmic thinking, problem-solving, and understanding of time complexity.</p>
-            <ul class="tag-list" aria-label="Skills used">
-              <li class="tag">DSA</li>
-              <li class="tag">Sorting &amp; Searching</li>
-              <li class="tag">C++ / Java</li>
+            <a href="files/ride-sharing-database.pdf" class="more">Read the report</a>
+          </article>
+
+          <article class="card">
+            <img src="images/project-4.png" alt="Title slide of the Student Grade Management System">
+            <h3>Student Grade Management System</h3>
+            <p>A C++ program that stores student records in arrays of structs and applies bubble sort, linear search, and binary search, with Big O analysis.</p>
+            <ul class="tags">
+              <li>C++</li>
+              <li>Arrays &amp; Structs</li>
+              <li>Sorting &amp; Searching</li>
             </ul>
-          </div>
-        </article>
+            <a href="files/student-grade-management.pdf" class="more">Read the report</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section section--tinted">
+    <section id="skills" class="tinted">
       <div class="container">
         <p class="eyebrow">Toolkit</p>
-        <h2 class="section__title">Skills &amp; Foundations</h2>
-        <div class="skills__grid">
-        <div class="skill-group">
-          <h3 class="skill-group__title">Languages</h3>
-          <ul class="tag-list">
-            <li class="tag">Java</li>
-            <li class="tag">C++</li>
-            <li class="tag">SQL</li>
-            <li class="tag">HTML5</li>
-            <li class="tag">CSS3</li>
-            <li class="tag">JavaScript</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group__title">Databases &amp; CS Core</h3>
-          <ul class="tag-list">
-            <li class="tag">MySQL</li>
-            <li class="tag">Oracle Database</li>
-            <li class="tag">ER Modeling</li>
-            <li class="tag">OOP</li>
-            <li class="tag">Data Structures &amp; Algorithms</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h3 class="skill-group__title">Tools &amp; Workflow</h3>
-          <ul class="tag-list">
-            <li class="tag">Git</li>
-            <li class="tag">GitHub</li>
-            <li class="tag">VS Code</li>
-            <li class="tag">GitHub Pages</li>
-          </ul>
-        </div>
+        <h2>Skills</h2>
+        <div class="cards three">
+          <div class="card">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Java</li>
+              <li>C++</li>
+              <li>SQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Databases &amp; CS Core</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>Oracle</li>
+              <li>ER Modeling</li>
+              <li>OOP</li>
+              <li>Data Structures &amp; Algorithms</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tools</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section--dark">
-      <div class="container contact__grid">
+    <section id="contact" class="dark">
+      <div class="container contact-grid">
         <div>
           <p class="eyebrow">Get in Touch</p>
-          <h2 class="section__title">Let's Connect</h2>
-          <p class="contact__text">
-   
-            Have a question, project idea, or opportunity you'd like to discuss? Send a message
-            using the form or reach out directly.
+          <h2>Let's Connect</h2>
+          <p class="contact-text">Have a question, project idea, or opportunity? Send a message or reach out directly.</p>
+          <a href="mailto:bishawmekitachew@gmail.com" class="btn primary">Email Me</a>
+          <p class="links">
+            <a href="https://github.com/bishumeka" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/bishaw-mekitachew-690486404" target="_blank" rel="noopener">LinkedIn</a>
           </p>
-          <div class="contact__actions">
-            <a href="mailto:bishawmekitachew@gmail.com" class="btn btn--primary" id="email-link">Email Me</a>
-            <button type="button" class="btn btn--outline-light" id="copy-email">Copy Email</button>
-          </div>
-          <p class="contact__status" id="copy-status" aria-live="polite"></p>
-          <div class="contact__socials">
-            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-            <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-          </div>
         </div>
 
-        <form class="contact-form" id="contact-form">
+        <form action="mailto:bishawmekitachew@gmail.com" method="post" enctype="text/plain">
           <div>
-            <label for="contact-name" class="form-label">Full Name</label>
-            <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name" autocomplete="name" minlength="2" required />
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" minlength="2" required>
           </div>
           <div>
-            <label for="contact-email" class="form-label">Email Address</label>
-            <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required />
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
           </div>
           <div>
-            <label for="contact-message" class="form-label">Message</label>
-            <textarea id="contact-message" name="message" rows="4" class="form-input" placeholder="Write your message (at least 10 characters)..." minlength="10" required></textarea>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" minlength="10" required></textarea>
           </div>
-          <button type="submit" class="btn btn--primary">Send Message</button>
+          <button type="submit" class="btn primary">Send Message</button>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer__inner">
-      <p>&copy; 2026 Bishaw Mekitachew</p>
-      <a href="#hero" class="footer__top">Back to top &uarr;</a>
-    </div>
+  <footer>
+    <p>&copy; 2026 Bishaw Mekitachew</p>
   </footer>
 </body>
 </html>

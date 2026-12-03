@@ -22,7 +22,7 @@ function setTheme(theme) {
 menuButton.addEventListener("click", () => setMenu(!menu.classList.contains("nav__links--open")));
 menu.addEventListener("click", (event) => event.target.closest("a") && setMenu(false));
 
-themeButton.setAttribute("aria-pressed", root.dataset.theme === "dark");
+setTheme(localStorage.getItem("theme") || "light");
 themeButton.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
 
 copyButton.addEventListener("click", async () => {
