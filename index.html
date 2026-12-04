@@ -5,16 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Bishaw Mekitachew, a third-year Computer Science student.">
   <title>Bishaw Mekitachew | Computer Science Student</title>
+  <script>
+    var savedTheme;
+    try { savedTheme = localStorage.getItem("theme"); } catch (error) {}
+    document.documentElement.dataset.theme = savedTheme === "dark" || savedTheme === "light"
+      ? savedTheme
+      : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <nav class="container navbar">
+    <nav class="container navbar" aria-label="Main">
       <a href="#home" class="logo">Bishaw<span>.</span></a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="cta">Contact Me</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Dark mode</button>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <div id="nav-menu" class="nav__links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="cta">Contact Me</a>
+      </div>
     </nav>
   </header>
 
@@ -72,7 +84,7 @@
               <li>ER Modeling</li>
               <li>SQL</li>
             </ul>
-            <a href="files/course-scheduling-database.pdf" class="more">Read the report</a>
+            <a href="files/course-scheduling-database.pdf" class="more" target="_blank" rel="noopener noreferrer" aria-label="View Project File: Course Scheduling (PDF, opens in a new tab)">View Project File →</a>
           </article>
 
           <article class="card">
@@ -84,7 +96,7 @@
               <li>OOP</li>
               <li>Desktop GUI</li>
             </ul>
-            <a href="files/employee-management-system.pdf" class="more">Read the report</a>
+            <a href="files/employee-management-system.pdf" class="more" target="_blank" rel="noopener noreferrer" aria-label="View Project File: Employee Management System (PDF, opens in a new tab)">View Project File →</a>
           </article>
 
           <article class="card">
@@ -96,7 +108,7 @@
               <li>Advanced DBMS</li>
               <li>Schema Design</li>
             </ul>
-            <a href="files/ride-sharing-database.pdf" class="more">Read the report</a>
+            <a href="files/ride-sharing-database.pdf" class="more" target="_blank" rel="noopener noreferrer" aria-label="View Project File: Ride Sharing Database (PDF, opens in a new tab)">View Project File →</a>
           </article>
 
           <article class="card">
@@ -108,7 +120,7 @@
               <li>Arrays &amp; Structs</li>
               <li>Sorting &amp; Searching</li>
             </ul>
-            <a href="files/student-grade-management.pdf" class="more">Read the report</a>
+            <a href="files/student-grade-management.pdf" class="more" target="_blank" rel="noopener noreferrer" aria-label="View Project File: Student Grade Management (PDF, opens in a new tab)">View Project File →</a>
           </article>
         </div>
       </div>
@@ -157,14 +169,18 @@
           <p class="eyebrow">Get in Touch</p>
           <h2>Let's Connect</h2>
           <p class="contact-text">Have a question, project idea, or opportunity? Send a message or reach out directly.</p>
-          <a href="mailto:bishawmekitachew@gmail.com" class="btn primary">Email Me</a>
+          <div class="buttons">
+            <a href="mailto:bishawmekitachew@gmail.com" id="email-link" class="btn primary">Email Me</a>
+            <button type="button" id="copy-email" class="btn">Copy Email</button>
+          </div>
+          <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
           <p class="links">
             <a href="https://github.com/bishumeka" target="_blank" rel="noopener">GitHub</a>
             <a href="https://www.linkedin.com/in/bishaw-mekitachew-690486404" target="_blank" rel="noopener">LinkedIn</a>
           </p>
         </div>
 
-        <form action="mailto:bishawmekitachew@gmail.com" method="post" enctype="text/plain">
+        <form id="contact-form" action="mailto:bishawmekitachew@gmail.com" method="post" enctype="text/plain">
           <div>
             <label for="name">Full Name</label>
             <input type="text" id="name" name="name" minlength="2" required>
@@ -186,5 +202,7 @@
   <footer>
     <p>&copy; 2026 Bishaw Mekitachew</p>
   </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
